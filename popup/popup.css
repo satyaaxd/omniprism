@@ -1,0 +1,7 @@
+:root { --bg: #0f172a; --acc: #38bdf8; --txt: #f8fafc; --brd: rgba(255,255,255,0.1); }
+body { width: 320px; background: var(--bg); color: var(--txt); font-family: sans-serif; padding: 16px; margin: 0; }
+.container { display: flex; flex-direction: column; gap: 15px; }
+h1 { font-size: 1.1rem; color: var(--acc); margin: 0; text-align: center; font-weight: 800; text-transform: uppercase; }
+.control-group { display: flex; justify-content: space-between; padding: 12px; background: rgba(255,255,255,0.05); border-radius: 10px; border: 1px solid var(--brd); font-size: 12px; align-items: center; }
+button { width: 100%; background: var(--acc); color: var(--bg); border: none; padding: 12px; border-radius: 8px; font-weight: 800; cursor: pointer; text-transform: uppercase; font-size: 11px; }
+footer { text-align: center; font-size: 10px; opacity: 0.5; padding-top: 10px; }
